@@ -1,0 +1,86 @@
+# Sistema Inteligente de Detección de Exoplanetas
+# Dependencias principales del proyecto
+
+# Análisis de datos y manipulación
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Machine Learning y Deep Learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+lightgbm>=4.0.0
+tensorflow>=2.13.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Visualización y gráficos
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Interfaz web y aplicación
+streamlit>=1.25.0
+gradio>=3.40.0
+
+# Conexiones web y APIs
+requests>=2.31.0
+urllib3>=2.0.0
+astroquery>=0.4.6
+
+# Persistencia y serialización
+joblib>=1.3.0
+
+# Utilidades y herramientas
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+
+# Procesamiento de imágenes (opcional)
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Jupyter y notebooks (desarrollo)
+jupyter>=1.0.0
+ipykernel>=6.25.0
+notebook>=7.0.0
+
+# Testing y calidad de código
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.7.0
+flake8>=6.0.0
+
+# Documentación
+sphinx>=7.1.0
+sphinx-rtd-theme>=1.3.0
+
+# Análisis estadístico avanzado
+statsmodels>=0.14.0
+astropy>=5.3.0  # Para cálculos astronómicos específicos
+
+# Optimización y rendimiento
+numba>=0.57.0
+cython>=3.0.0
+
+# Manejo de archivos y formatos
+h5py>=3.9.0
+pyarrow>=12.0.0  # Para archivos parquet
+openpyxl>=3.1.0  # Para archivos Excel
+
+# Configuración y logging
+pyyaml>=6.0.0
+colorlog>=6.7.0
+
+# Monitoreo y métricas
+psutil>=5.9.0
+memory-profiler>=0.61.0
+
+# Compatibilidad y utilidades del sistema
+pathlib2>=2.3.7
+importlib-metadata>=6.8.0
+
+# Versiones específicas para estabilidad
+# (Estas versiones han sido probadas y son compatibles)
+setuptools>=68.0.0
+wheel>=0.41.0
+pip>=23.2.0

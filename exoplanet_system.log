@@ -1,0 +1,352 @@
+2025-10-05 05:22:55,047 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:22:55,049 - INFO - Iniciando descarga de datos de NASA...
+2025-10-05 05:22:55,050 - INFO - Descargando datos Kepler KOI...
+2025-10-05 05:22:55,050 - ERROR - Error durante la descarga: 'NASAExoplanetDataLoader' object has no attribute 'download_kepler_koi_data'
+2025-10-05 05:22:55,051 - INFO - Descarga completada: 0/3 exitosas (0.0%)
+2025-10-05 05:24:54,736 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:24:54,737 - INFO - Iniciando descarga de datos de NASA...
+2025-10-05 05:24:54,737 - INFO - Descargando datos Kepler KOI...
+2025-10-05 05:24:54,739 - INFO - Descargando Kepler Objects of Interest (KOI)...
+2025-10-05 05:24:54,739 - INFO - URL: https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?api_key=l6OQ690W1ew5I1FAWX3RF5veV3u6rYptLIpCc3iA&table=cumulative&format=csv
+2025-10-05 05:25:00,288 - INFO - Descargados 9564 registros para Kepler Objects of Interest (KOI)
+2025-10-05 05:25:00,700 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_koi_data.csv
+2025-10-05 05:25:00,737 - INFO - Descargando planetas confirmados Kepler...
+2025-10-05 05:25:00,738 - INFO - Descargando Confirmed Kepler Planets...
+2025-10-05 05:25:00,738 - INFO - URL: https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?api_key=l6OQ690W1ew5I1FAWX3RF5veV3u6rYptLIpCc3iA&table=exoplanets&format=csv&where=pl_kepflag=1
+2025-10-05 05:25:01,831 - ERROR - Error en la API: ERROR<br>
+Error Type: UserError - "table" parameter<br>
+Message:    "exoplanets" is not a valid table.
+
+2025-10-05 05:25:01,837 - INFO - Descarga completada: 1/2 exitosas (50.0%)
+2025-10-05 05:26:41,634 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:26:41,635 - INFO - Iniciando descarga de datos de NASA...
+2025-10-05 05:26:41,635 - INFO - Descargando datos Kepler KOI...
+2025-10-05 05:26:41,636 - INFO - Descargando Kepler Objects of Interest (KOI)...
+2025-10-05 05:26:41,636 - INFO - URL: https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?api_key=l6OQ690W1ew5I1FAWX3RF5veV3u6rYptLIpCc3iA&table=cumulative&format=csv
+2025-10-05 05:26:48,044 - INFO - Descargados 9564 registros para Kepler Objects of Interest (KOI)
+2025-10-05 05:26:48,352 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_koi_data.csv
+2025-10-05 05:26:48,359 - INFO - Descargando datos de sistemas planetarios...
+2025-10-05 05:26:48,359 - INFO - Descargando Planetary Systems...
+2025-10-05 05:26:48,359 - INFO - URL: https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?api_key=l6OQ690W1ew5I1FAWX3RF5veV3u6rYptLIpCc3iA&table=ps&format=csv
+2025-10-05 05:26:49,411 - ERROR - Error en la API: ERROR<br>
+Error Type: UserError - "table" parameter<br>
+Message:    "ps" is not a valid table.
+
+2025-10-05 05:26:49,421 - INFO - Descarga completada: 1/2 exitosas (50.0%)
+2025-10-05 05:30:30,218 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:30:30,218 - INFO - Iniciando descarga de datos de NASA...
+2025-10-05 05:30:30,218 - INFO - Descargando datos Kepler KOI...
+2025-10-05 05:30:30,219 - ERROR - Error durante la descarga: 'NASAExoplanetDataLoader' object has no attribute 'datasets'
+2025-10-05 05:30:30,219 - INFO - Descarga completada: 0/3 exitosas (0.0%)
+2025-10-05 05:34:29,222 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:34:29,237 - INFO -   � kepler_koi: Kepler Objects of Interest (KOI) - DR25 (tabla: koi)
+2025-10-05 05:34:29,267 - INFO -   � planetary_systems: Planetary Systems Composite Parameters (tabla: pscomppars)
+2025-10-05 05:34:29,268 - INFO -   � kepler_stellar: Kepler Stellar Properties DR25 (tabla: q1_q17_dr25_stellar)
+2025-10-05 05:34:29,275 - ERROR - Error durante la descarga: NASAExoplanetDataLoader.download_all_datasets() got an unexpected keyword argument 'max_rows_per_dataset'
+2025-10-05 05:35:32,328 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:35:32,337 - INFO -   � kepler_koi: Kepler Objects of Interest (KOI) - DR25 (tabla: koi)
+2025-10-05 05:35:32,338 - INFO -   � planetary_systems: Planetary Systems Composite Parameters (tabla: pscomppars)
+2025-10-05 05:35:32,338 - INFO -   � kepler_stellar: Kepler Stellar Properties DR25 (tabla: q1_q17_dr25_stellar)
+2025-10-05 05:35:32,341 - INFO - Descargando dataset: kepler_koi
+2025-10-05 05:35:32,342 - INFO - Descargando Kepler Objects of Interest (KOI) - DR25 usando API TAP...
+2025-10-05 05:35:32,342 - INFO - Ejecutando consulta: SELECT TOP 1000 kepid, kepler_name, koi_period, koi_depth, koi_prad, koi_dor, koi_model_snr, koi_disposition, koi_fpflag_co, koi_fpflag_nt, koi_fpflag_ss, koi_fpflag_ec FROM koi
+2025-10-05 05:35:44,038 - INFO - Descarga exitosa: 54655 registros obtenidos para kepler_koi
+2025-10-05 05:35:44,363 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_koi_data.csv
+2025-10-05 05:35:44,364 - INFO - Descargando dataset: planetary_systems
+2025-10-05 05:35:44,364 - INFO - Descargando Planetary Systems Composite Parameters usando API TAP...
+2025-10-05 05:35:44,365 - INFO - Ejecutando consulta: SELECT TOP 1000 pl_name, pl_orbper, pl_rade, pl_masse, st_teff, st_rad, st_mass, pl_eqt, pl_insol FROM pscomppars
+2025-10-05 05:35:53,003 - INFO - Descarga exitosa: 6022 registros obtenidos para planetary_systems
+2025-10-05 05:35:53,109 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\planetary_systems_data.csv
+2025-10-05 05:35:53,110 - INFO - Descargando dataset: kepler_stellar
+2025-10-05 05:35:53,111 - INFO - Descargando Kepler Stellar Properties DR25 usando API TAP...
+2025-10-05 05:35:53,112 - INFO - Ejecutando consulta: SELECT TOP 1000 kepid, kic_kepmag, kic_teff, kic_logg, kic_feh, kic_radius, kic_mass FROM q1_q17_dr25_stellar
+2025-10-05 05:35:53,498 - ERROR - Error al descargar kepler_stellar: 'kic_mass' is an invalid identifier. This error can be caused by invalid column names, missing quotes, or other syntax errors
+2025-10-05 05:35:53,499 - INFO - Intentando descarga b�sica para kepler_stellar...
+2025-10-05 05:36:29,153 - INFO - Descarga b�sica exitosa: 200038 registros
+2025-10-05 05:36:35,621 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_stellar_data.csv
+2025-10-05 05:36:35,700 - INFO - Descargando datos KOI con filtros para ML...
+2025-10-05 05:36:37,862 - INFO - Descarga filtrada exitosa: 145 registros
+2025-10-05 05:36:37,905 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_candidates_filtered.csv
+2025-10-05 05:37:14,180 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:37:14,181 - INFO - Iniciando preprocesamiento de datos...
+2025-10-05 05:37:14,182 - INFO - Preprocesando kepler_koi_data.csv...
+2025-10-05 05:37:14,348 - WARNING - Archivo no encontrado: tess_toi_data.csv
+2025-10-05 05:37:14,349 - WARNING - Archivo no encontrado: kepler_confirmed_data.csv
+2025-10-05 05:37:14,349 - INFO - Preprocesamiento completado: 0 archivos procesados
+2025-10-05 05:38:56,259 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:38:56,260 - INFO - Iniciando preprocesamiento de datos...
+2025-10-05 05:38:56,260 - INFO - Preprocesando kepler_koi_data.csv...
+2025-10-05 05:38:56,340 - INFO - Iniciando pipeline de preprocesamiento completo
+2025-10-05 05:38:56,342 - INFO - Iniciando limpieza de datos. Shape inicial: (54655, 12)
+2025-10-05 05:38:56,395 - INFO - Eliminados 17649 duplicados
+2025-10-05 05:38:56,437 - INFO - Limpieza completada. Shape final: (37006, 12)
+2025-10-05 05:38:56,437 - INFO - Manejando valores faltantes...
+2025-10-05 05:38:56,550 - INFO - Valores faltantes manejados exitosamente
+2025-10-05 05:38:56,550 - INFO - Preparando variable objetivo: koi_disposition
+2025-10-05 05:38:56,572 - INFO - Clases encontradas: ['CANDIDATE', 'CONFIRMED', 'FALSE_POSITIVE']
+2025-10-05 05:38:56,578 - INFO - Distribuci�n: {2: 15150, 1: 12594, 0: 9262}
+2025-10-05 05:38:56,587 - INFO - Codificando variables categ�ricas: ['koi_fpflag_nt', 'koi_fpflag_ss', 'koi_fpflag_co', 'koi_fpflag_ec']
+2025-10-05 05:38:56,623 - INFO - Variables categ�ricas codificadas exitosamente
+2025-10-05 05:38:56,624 - INFO - Dividiendo datos en conjuntos de entrenamiento, validaci�n y prueba
+2025-10-05 05:38:56,680 - INFO - Tama�os de conjuntos - Train: 22203, Val: 7401, Test: 7402
+2025-10-05 05:38:56,681 - INFO - Normalizando caracter�sticas...
+2025-10-05 05:38:56,704 - INFO - Normalizaci�n completada
+2025-10-05 05:38:56,704 - INFO - Normalizando caracter�sticas...
+2025-10-05 05:38:56,735 - INFO - Normalizaci�n completada
+2025-10-05 05:38:56,736 - INFO - Balanceando dataset usando m�todo: smote
+2025-10-05 05:38:56,739 - INFO - Distribuci�n original: {2: 9090, 1: 7556, 0: 5557}
+2025-10-05 05:38:57,173 - INFO - Distribuci�n balanceada: {2: 9090, 0: 9090, 1: 9090}
+2025-10-05 05:38:57,174 - INFO - Pipeline de preprocesamiento completado exitosamente
+2025-10-05 05:38:57,514 - WARNING - Archivo no encontrado: tess_toi_data.csv
+2025-10-05 05:38:57,514 - WARNING - Archivo no encontrado: kepler_confirmed_data.csv
+2025-10-05 05:38:57,515 - INFO - Preprocesamiento completado: 1 archivos procesados
+2025-10-05 05:42:51,602 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:42:51,603 - INFO - Iniciando entrenamiento de modelos...
+2025-10-05 05:42:51,604 - INFO - Entrenando modelos con processed_kepler_koi_data.csv...
+2025-10-05 05:42:51,714 - INFO - Entrenamiento completado para 0 datasets
+2025-10-05 05:50:21,708 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:50:21,709 - INFO - Iniciando entrenamiento de modelos...
+2025-10-05 05:50:21,711 - INFO - Entrenando modelos con processed_kepler_koi_data.csv...
+2025-10-05 05:50:22,118 - INFO - Iniciando entrenamiento de todos los modelos...
+2025-10-05 05:50:22,119 - INFO - Entrenando modelo: random_forest
+2025-10-05 05:50:39,437 - INFO - random_forest - Val Accuracy: 0.8601, Val F1: 0.8608
+2025-10-05 05:50:39,437 - INFO - Entrenando modelo: xgboost
+2025-10-05 05:50:49,846 - INFO - xgboost - Val Accuracy: 0.8548, Val F1: 0.8556
+2025-10-05 05:50:49,846 - INFO - Entrenando modelo: lightgbm
+2025-10-05 05:51:01,254 - INFO - lightgbm - Val Accuracy: 0.8542, Val F1: 0.8553
+2025-10-05 05:51:01,255 - INFO - Entrenando red neuronal...
+2025-10-05 05:54:01,971 - INFO - Neural Network - Val Accuracy: 0.7844, Val F1: 0.7861
+2025-10-05 05:54:01,971 - INFO - Mejor modelo: random_forest (F1: 0.8608)
+2025-10-05 05:54:01,971 - INFO - Entrenamiento de todos los modelos completado
+2025-10-05 05:54:01,980 - INFO - Entrenamiento completado para 0 datasets
+2025-10-05 05:55:21,067 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 05:55:21,072 - INFO - Iniciando entrenamiento de modelos...
+2025-10-05 05:55:21,077 - INFO - Entrenando modelos con processed_kepler_koi_data.csv...
+2025-10-05 05:55:21,382 - INFO - Iniciando entrenamiento de todos los modelos...
+2025-10-05 05:55:21,384 - INFO - Entrenando modelo: random_forest
+2025-10-05 05:55:36,509 - INFO - random_forest - Val Accuracy: 0.8601, Val F1: 0.8608
+2025-10-05 05:55:36,509 - INFO - Entrenando modelo: xgboost
+2025-10-05 05:55:51,647 - INFO - xgboost - Val Accuracy: 0.8548, Val F1: 0.8556
+2025-10-05 05:55:51,648 - INFO - Entrenando modelo: lightgbm
+2025-10-05 05:55:56,515 - INFO - lightgbm - Val Accuracy: 0.8542, Val F1: 0.8553
+2025-10-05 05:55:56,515 - INFO - Entrenando red neuronal...
+2025-10-05 05:59:53,099 - INFO - Neural Network - Val Accuracy: 0.7829, Val F1: 0.7829
+2025-10-05 05:59:53,099 - INFO - Mejor modelo: random_forest (F1: 0.8608)
+2025-10-05 05:59:53,100 - INFO - Entrenamiento de todos los modelos completado
+2025-10-05 06:00:07,899 - ERROR - Error al entrenar con processed_kepler_koi_data.csv: ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'
+2025-10-05 06:00:07,899 - INFO - Entrenamiento completado para 0 datasets
+2025-10-05 06:01:42,323 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 06:01:42,324 - INFO - Iniciando entrenamiento de modelos...
+2025-10-05 06:01:42,327 - INFO - Entrenando modelos con processed_kepler_koi_data.csv...
+2025-10-05 06:01:42,522 - INFO - Iniciando entrenamiento de todos los modelos...
+2025-10-05 06:01:42,523 - INFO - Entrenando modelo: random_forest
+2025-10-05 06:02:14,010 - INFO - random_forest - Val Accuracy: 0.8601, Val F1: 0.8608
+2025-10-05 06:02:14,011 - INFO - Entrenando modelo: xgboost
+2025-10-05 06:02:48,173 - INFO - xgboost - Val Accuracy: 0.8548, Val F1: 0.8556
+2025-10-05 06:02:48,175 - INFO - Entrenando modelo: lightgbm
+2025-10-05 06:03:04,845 - INFO - lightgbm - Val Accuracy: 0.8542, Val F1: 0.8553
+2025-10-05 06:03:04,845 - INFO - Entrenando red neuronal...
+2025-10-05 06:07:16,333 - INFO - Neural Network - Val Accuracy: 0.7873, Val F1: 0.7872
+2025-10-05 06:07:16,334 - INFO - Mejor modelo: random_forest (F1: 0.8608)
+2025-10-05 06:07:16,334 - INFO - Entrenamiento de todos los modelos completado
+2025-10-05 06:07:19,042 - ERROR - Error al entrenar con processed_kepler_koi_data.csv: all elements of target should be between 0 and 1
+2025-10-05 06:07:19,044 - INFO - Entrenamiento completado para 0 datasets
+2025-10-05 06:18:17,616 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 06:18:17,616 - INFO - 🚀 Iniciando pipeline completo del sistema...
+2025-10-05 06:18:17,617 - INFO - 📥 Paso 1: Descargando datos...
+2025-10-05 06:18:17,618 - INFO - 🚀 Iniciando descarga de datos del NASA Exoplanet Archive (API TAP 2025)...
+2025-10-05 06:18:17,620 - INFO - 📋 Datasets disponibles:
+2025-10-05 06:18:17,620 - INFO -   • kepler_koi: Kepler Objects of Interest (KOI) - DR25 (tabla: koi)
+2025-10-05 06:18:17,621 - INFO -   • planetary_systems: Planetary Systems Composite Parameters (tabla: pscomppars)
+2025-10-05 06:18:17,621 - INFO -   • kepler_stellar: Kepler Stellar Properties DR25 (tabla: q1_q17_dr25_stellar)
+2025-10-05 06:18:17,621 - INFO - 📡 Descargando datasets (máximo 1000 registros por dataset)...
+2025-10-05 06:18:17,622 - INFO - Descargando dataset: kepler_koi
+2025-10-05 06:18:17,623 - INFO - Descargando Kepler Objects of Interest (KOI) - DR25 usando API TAP...
+2025-10-05 06:18:17,624 - INFO - Ejecutando consulta: SELECT TOP 1000 kepid, kepler_name, koi_period, koi_depth, koi_prad, koi_dor, koi_model_snr, koi_disposition, koi_fpflag_co, koi_fpflag_nt, koi_fpflag_ss, koi_fpflag_ec FROM koi
+2025-10-05 06:18:17,631 - DEBUG - Starting new HTTPS connection (1): exoplanetarchive.ipac.caltech.edu:443
+2025-10-05 06:18:19,812 - DEBUG - https://exoplanetarchive.ipac.caltech.edu:443 "POST /TAP//sync HTTP/1.1" 200 None
+2025-10-05 06:18:19,938 - DEBUG - Starting new HTTPS connection (1): exoplanetarchive.ipac.caltech.edu:443
+2025-10-05 06:18:21,790 - DEBUG - https://exoplanetarchive.ipac.caltech.edu:443 "GET /cgi-bin/nstedAPI/nph-nstedAPI?table=koi&select=kepid%2C+kepler_name%2C+koi_period%2C+koi_depth%2C+koi_prad%2C+koi_dor%2C+koi_model_snr%2C+koi_disposition%2C+koi_fpflag_co%2C+koi_fpflag_nt%2C+koi_fpflag_ss%2C+koi_fpflag_ec&format=ipac HTTP/1.1" 200 None
+2025-10-05 06:18:24,346 - INFO - Descarga exitosa: 54655 registros obtenidos para kepler_koi
+2025-10-05 06:18:24,771 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_koi_data.csv
+2025-10-05 06:18:24,772 - INFO - Descargando dataset: planetary_systems
+2025-10-05 06:18:24,772 - INFO - Descargando Planetary Systems Composite Parameters usando API TAP...
+2025-10-05 06:18:24,773 - INFO - Ejecutando consulta: SELECT TOP 1000 pl_name, pl_orbper, pl_rade, pl_masse, st_teff, st_rad, st_mass, pl_eqt, pl_insol FROM pscomppars
+2025-10-05 06:18:24,774 - DEBUG - Resetting dropped connection: exoplanetarchive.ipac.caltech.edu
+2025-10-05 06:18:26,938 - DEBUG - https://exoplanetarchive.ipac.caltech.edu:443 "POST /TAP//sync HTTP/1.1" 200 None
+2025-10-05 06:18:28,316 - INFO - Descarga exitosa: 6022 registros obtenidos para planetary_systems
+2025-10-05 06:18:28,395 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\planetary_systems_data.csv
+2025-10-05 06:18:28,396 - INFO - Descargando dataset: kepler_stellar
+2025-10-05 06:18:28,396 - INFO - Descargando Kepler Stellar Properties DR25 usando API TAP...
+2025-10-05 06:18:28,396 - INFO - Ejecutando consulta: SELECT TOP 1000 kepid, kic_kepmag, kic_teff, kic_logg, kic_feh, kic_radius, kic_mass FROM q1_q17_dr25_stellar
+2025-10-05 06:18:28,819 - DEBUG - https://exoplanetarchive.ipac.caltech.edu:443 "GET /cgi-bin/nstedAPI/nph-nstedAPI?table=q1_q17_dr25_stellar&select=kepid%2C+kic_kepmag%2C+kic_teff%2C+kic_logg%2C+kic_feh%2C+kic_radius%2C+kic_mass&format=ipac HTTP/1.1" 200 None
+2025-10-05 06:18:28,839 - ERROR - Error al descargar kepler_stellar: 'kic_mass' is an invalid identifier. This error can be caused by invalid column names, missing quotes, or other syntax errors
+2025-10-05 06:18:28,840 - INFO - Intentando descarga básica para kepler_stellar...
+2025-10-05 06:18:28,842 - DEBUG - Resetting dropped connection: exoplanetarchive.ipac.caltech.edu
+2025-10-05 06:18:37,671 - DEBUG - https://exoplanetarchive.ipac.caltech.edu:443 "GET /cgi-bin/nstedAPI/nph-nstedAPI?table=q1_q17_dr25_stellar&format=ipac HTTP/1.1" 200 None
+2025-10-05 06:18:52,546 - INFO - Descarga básica exitosa: 200038 registros
+2025-10-05 06:18:59,099 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_stellar_data.csv
+2025-10-05 06:18:59,138 - INFO - 📊 Resultados de descarga:
+2025-10-05 06:18:59,138 - INFO -   • kepler_koi: ✅ Exitoso
+2025-10-05 06:18:59,138 - INFO -   • planetary_systems: ✅ Exitoso
+2025-10-05 06:18:59,139 - INFO -   • kepler_stellar: ✅ Exitoso
+2025-10-05 06:18:59,139 - INFO - 📈 Resumen: 3/3 descargas exitosas
+2025-10-05 06:18:59,139 - INFO - 🤖 Ejemplo de descarga filtrada para ML:
+2025-10-05 06:18:59,139 - INFO -    Descargando candidatos de Kepler con período > 300 días y radio < 2 R⊕...
+2025-10-05 06:18:59,140 - INFO - Descargando datos KOI con filtros para ML...
+2025-10-05 06:18:59,141 - DEBUG - Resetting dropped connection: exoplanetarchive.ipac.caltech.edu
+2025-10-05 06:19:00,504 - DEBUG - https://exoplanetarchive.ipac.caltech.edu:443 "GET /cgi-bin/nstedAPI/nph-nstedAPI?table=koi&where=koi_disposition+%3D+%27CANDIDATE%27+AND+koi_period+%3E+300+AND+koi_prad+%3C+2&format=ipac HTTP/1.1" 200 None
+2025-10-05 06:19:00,969 - INFO - Descarga filtrada exitosa: 145 registros
+2025-10-05 06:19:00,969 - INFO -    ✅ 145 candidatos filtrados obtenidos
+2025-10-05 06:19:00,979 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_candidates_filtered.csv
+2025-10-05 06:19:00,979 - INFO - 🔧 Paso 2: Preprocesando datos...
+2025-10-05 06:19:00,980 - INFO - Iniciando preprocesamiento de datos...
+2025-10-05 06:19:00,980 - INFO - Preprocesando kepler_koi_data.csv...
+2025-10-05 06:19:01,120 - INFO - Iniciando pipeline de preprocesamiento completo
+2025-10-05 06:19:01,121 - INFO - Iniciando limpieza de datos. Shape inicial: (54655, 12)
+2025-10-05 06:19:01,171 - INFO - Eliminados 17649 duplicados
+2025-10-05 06:19:01,228 - INFO - Limpieza completada. Shape final: (37006, 12)
+2025-10-05 06:19:01,228 - INFO - Manejando valores faltantes...
+2025-10-05 06:19:01,313 - INFO - Valores faltantes manejados exitosamente
+2025-10-05 06:19:01,314 - INFO - Preparando variable objetivo: koi_disposition
+2025-10-05 06:19:01,331 - INFO - Clases encontradas: ['CANDIDATE', 'CONFIRMED', 'FALSE_POSITIVE']
+2025-10-05 06:19:01,334 - INFO - Distribución: {2: 15150, 1: 12594, 0: 9262}
+2025-10-05 06:19:01,344 - INFO - Codificando variables categóricas: ['koi_fpflag_nt', 'koi_fpflag_ss', 'koi_fpflag_co', 'koi_fpflag_ec']
+2025-10-05 06:19:01,367 - INFO - Variables categóricas codificadas exitosamente
+2025-10-05 06:19:01,368 - INFO - Dividiendo datos en conjuntos de entrenamiento, validación y prueba
+2025-10-05 06:19:01,416 - INFO - Tamaños de conjuntos - Train: 22203, Val: 7401, Test: 7402
+2025-10-05 06:19:01,417 - INFO - Normalizando características...
+2025-10-05 06:19:01,434 - INFO - Normalización completada
+2025-10-05 06:19:01,434 - INFO - Normalizando características...
+2025-10-05 06:19:01,454 - INFO - Normalización completada
+2025-10-05 06:19:01,454 - INFO - Balanceando dataset usando método: smote
+2025-10-05 06:19:01,456 - INFO - Distribución original: {2: 9090, 1: 7556, 0: 5557}
+2025-10-05 06:19:01,946 - INFO - Distribución balanceada: {2: 9090, 0: 9090, 1: 9090}
+2025-10-05 06:19:01,947 - INFO - Pipeline de preprocesamiento completado exitosamente
+2025-10-05 06:19:02,614 - INFO - ✅ kepler_koi_data.csv preprocesado exitosamente
+2025-10-05 06:19:02,615 - WARNING - Archivo no encontrado: tess_toi_data.csv
+2025-10-05 06:19:02,615 - WARNING - Archivo no encontrado: kepler_confirmed_data.csv
+2025-10-05 06:19:02,615 - INFO - Preprocesamiento completado: 1 archivos procesados
+2025-10-05 06:19:02,615 - INFO - 🤖 Paso 3: Entrenando modelos...
+2025-10-05 06:19:02,616 - INFO - Iniciando entrenamiento de modelos...
+2025-10-05 06:19:02,616 - INFO - Entrenando modelos con processed_kepler_koi_data.csv...
+2025-10-05 06:19:02,758 - INFO - Iniciando entrenamiento de todos los modelos...
+2025-10-05 06:19:02,759 - INFO - Entrenando modelo: random_forest
+2025-10-05 06:19:08,766 - INFO - random_forest - Val Accuracy: 0.8601, Val F1: 0.8608
+2025-10-05 06:19:08,767 - INFO - Entrenando modelo: xgboost
+2025-10-05 06:19:16,636 - INFO - xgboost - Val Accuracy: 0.8548, Val F1: 0.8556
+2025-10-05 06:19:16,636 - INFO - Entrenando modelo: lightgbm
+2025-10-05 06:19:21,937 - INFO - lightgbm - Val Accuracy: 0.8542, Val F1: 0.8553
+2025-10-05 06:19:21,938 - INFO - Entrenando red neuronal...
+2025-10-05 08:43:26,476 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 08:43:26,514 - INFO - 🚀 Iniciando pipeline completo del sistema...
+2025-10-05 08:43:26,516 - INFO - 📥 Paso 1: Descargando datos...
+2025-10-05 08:43:26,517 - INFO - 🚀 Iniciando descarga de datos del NASA Exoplanet Archive (API TAP 2025)...
+2025-10-05 08:43:26,518 - INFO - 📋 Datasets disponibles:
+2025-10-05 08:43:26,518 - INFO -   • kepler_koi: Kepler Objects of Interest (KOI) - DR25 (tabla: koi)
+2025-10-05 08:43:26,520 - INFO -   • planetary_systems: Planetary Systems Composite Parameters (tabla: pscomppars)
+2025-10-05 08:43:26,521 - INFO -   • kepler_stellar: Kepler Stellar Properties DR25 (tabla: q1_q17_dr25_stellar)
+2025-10-05 08:43:26,522 - INFO -   • tess_toi: TESS Objects of Interest (TOI) (tabla: toi)
+2025-10-05 08:43:26,523 - INFO - 📡 Descargando datasets (máximo 1000 registros por dataset)...
+2025-10-05 08:43:26,525 - INFO - Descargando dataset: kepler_koi
+2025-10-05 08:43:26,526 - INFO - Descargando Kepler Objects of Interest (KOI) - DR25 usando API TAP...
+2025-10-05 08:43:26,527 - INFO - Ejecutando consulta: SELECT TOP 1000 kepid, kepler_name, koi_period, koi_depth, koi_prad, koi_dor, koi_model_snr, koi_disposition, koi_fpflag_co, koi_fpflag_nt, koi_fpflag_ss, koi_fpflag_ec FROM koi
+2025-10-05 08:43:41,133 - INFO - Descarga exitosa: 54655 registros obtenidos para kepler_koi
+2025-10-05 08:43:41,614 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_koi_data.csv
+2025-10-05 08:43:41,615 - INFO - Descargando dataset: planetary_systems
+2025-10-05 08:43:41,616 - INFO - Descargando Planetary Systems Composite Parameters usando API TAP...
+2025-10-05 08:43:41,617 - INFO - Ejecutando consulta: SELECT TOP 1000 pl_name, pl_orbper, pl_rade, pl_masse, st_teff, st_rad, st_mass, pl_eqt, pl_insol FROM pscomppars
+2025-10-05 08:43:47,546 - INFO - Descarga exitosa: 6022 registros obtenidos para planetary_systems
+2025-10-05 08:43:47,623 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\planetary_systems_data.csv
+2025-10-05 08:43:47,624 - INFO - Descargando dataset: kepler_stellar
+2025-10-05 08:43:47,624 - INFO - Descargando Kepler Stellar Properties DR25 usando API TAP...
+2025-10-05 08:43:47,625 - INFO - Ejecutando consulta: SELECT TOP 1000 kepid, kic_kepmag, kic_teff, kic_logg, kic_feh, kic_radius, kic_mass FROM q1_q17_dr25_stellar
+2025-10-05 08:43:48,030 - ERROR - Error al descargar kepler_stellar: 'kic_mass' is an invalid identifier. This error can be caused by invalid column names, missing quotes, or other syntax errors
+2025-10-05 08:43:48,031 - INFO - Intentando descarga básica para kepler_stellar...
+2025-10-05 08:44:15,763 - INFO - Descarga básica exitosa: 200038 registros
+2025-10-05 08:44:21,829 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_stellar_data.csv
+2025-10-05 08:44:21,830 - INFO - Descargando dataset: tess_toi
+2025-10-05 08:44:21,831 - INFO - Descargando TESS Objects of Interest (TOI) usando API TAP...
+2025-10-05 08:44:21,831 - INFO - Ejecutando consulta: SELECT TOP 1000 toi, tfopwg_disp, period, planet_radius, stellar_teff FROM toi
+2025-10-05 08:44:23,975 - ERROR - Error al descargar tess_toi: ORA-00904: 'STELLAR_TEFF': invalid identifier
+2025-10-05 08:44:23,977 - INFO - Intentando descarga básica para tess_toi...
+2025-10-05 08:44:45,569 - INFO - Descarga básica exitosa: 7703 registros
+2025-10-05 08:44:46,007 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\tess_toi_data.csv
+2025-10-05 08:44:46,008 - INFO - 📊 Resultados de descarga:
+2025-10-05 08:44:46,008 - INFO -   • kepler_koi: ✅ Exitoso
+2025-10-05 08:44:46,009 - INFO -   • planetary_systems: ✅ Exitoso
+2025-10-05 08:44:46,010 - INFO -   • kepler_stellar: ✅ Exitoso
+2025-10-05 08:44:46,010 - INFO -   • tess_toi: ✅ Exitoso
+2025-10-05 08:44:46,011 - INFO - 📈 Resumen: 4/4 descargas exitosas
+2025-10-05 08:44:46,011 - INFO - 🤖 Ejemplo de descarga filtrada para ML:
+2025-10-05 08:44:46,012 - INFO -    Descargando candidatos de Kepler con período > 300 días y radio < 2 R⊕...
+2025-10-05 08:44:46,013 - INFO - Descargando datos KOI con filtros para ML...
+2025-10-05 08:44:46,546 - INFO - Descarga filtrada exitosa: 145 registros
+2025-10-05 08:44:46,547 - INFO -    ✅ 145 candidatos filtrados obtenidos
+2025-10-05 08:44:46,563 - INFO - Datos guardados en: C:\Users\Jhonatan Florian\OneDrive - Universidad Cooperativa de Colombia\Documents\Proyectos\Nasa_IA\data\kepler_candidates_filtered.csv
+2025-10-05 08:44:46,565 - INFO - 🔧 Paso 2: Preprocesando datos...
+2025-10-05 08:44:46,566 - INFO - Iniciando preprocesamiento de datos...
+2025-10-05 08:44:46,568 - INFO - Preprocesando kepler_koi_data.csv...
+2025-10-05 08:44:46,695 - INFO - Iniciando pipeline de preprocesamiento completo
+2025-10-05 08:44:46,696 - INFO - Iniciando limpieza de datos. Shape inicial: (54655, 12)
+2025-10-05 08:44:46,769 - INFO - Eliminados 17649 duplicados
+2025-10-05 08:44:46,828 - INFO - Limpieza completada. Shape final: (37006, 12)
+2025-10-05 08:44:46,829 - INFO - Manejando valores faltantes...
+2025-10-05 08:44:46,908 - INFO - Valores faltantes manejados exitosamente
+2025-10-05 08:44:46,909 - INFO - Preparando variable objetivo: koi_disposition
+2025-10-05 08:44:46,950 - INFO - Clases encontradas: ['CANDIDATE', 'CONFIRMED', 'FALSE_POSITIVE']
+2025-10-05 08:44:46,952 - INFO - Distribución multiclass: {2: 15150, 1: 12594, 0: 9262}
+2025-10-05 08:44:46,954 - INFO - Distribución binaria: {1: 21856, 0: 15150}
+2025-10-05 08:44:46,959 - INFO - Codificando variables categóricas: ['koi_fpflag_nt', 'koi_fpflag_ss', 'koi_fpflag_co', 'koi_fpflag_ec']
+2025-10-05 08:44:47,014 - INFO - Variables categóricas codificadas exitosamente
+2025-10-05 08:44:47,015 - INFO - Dividiendo datos para multiclase y binario
+2025-10-05 08:44:47,068 - INFO - Normalizando características...
+2025-10-05 08:44:47,082 - INFO - Normalización completada
+2025-10-05 08:44:47,087 - INFO - Balanceando dataset usando método: smote
+2025-10-05 08:44:47,089 - INFO - Distribución original: {2: 9090, 1: 7556, 0: 5557}
+2025-10-05 08:44:47,458 - INFO - Distribución balanceada: {2: 9090, 0: 9090, 1: 9090}
+2025-10-05 08:44:47,460 - INFO - Pipeline de preprocesamiento completado exitosamente
+2025-10-05 08:44:47,904 - INFO - ✅ kepler_koi_data.csv preprocesado exitosamente
+2025-10-05 08:44:47,905 - INFO - Preprocesando tess_toi_data.csv...
+2025-10-05 08:44:48,031 - INFO - Iniciando pipeline de preprocesamiento completo
+2025-10-05 08:44:48,032 - ERROR - ❌ Error al preprocesar tess_toi_data.csv: No se pudo identificar la columna objetivo
+2025-10-05 08:44:48,032 - WARNING - Archivo no encontrado: kepler_confirmed_data.csv
+2025-10-05 08:44:48,032 - INFO - Preprocesamiento completado: 1 archivos procesados
+2025-10-05 08:44:48,033 - INFO - 🤖 Paso 3: Entrenando modelos...
+2025-10-05 08:44:48,034 - INFO - Iniciando entrenamiento de modelos (PyTorch)...
+2025-10-05 08:44:48,034 - INFO - Entrenando modelos con processed_kepler_koi_data.csv...
+2025-10-05 08:44:48,130 - INFO - 🚀 Iniciando entrenamiento con PyTorch...
+2025-10-05 08:50:30,841 - INFO - ✅ Modelo PyTorch entrenado - Accuracy: 0.6338
+2025-10-05 08:50:30,843 - INFO - Entrenamiento completado para 1 datasets
+2025-10-05 08:50:30,844 - INFO - ✅ Pipeline completo ejecutado exitosamente!
+2025-10-05 08:50:30,846 - INFO - 🌐 Puedes ejecutar la interfaz web con: streamlit run src/ui_app.py
+2025-10-05 10:29:15,090 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 10:29:15,091 - INFO - 📊 Estado del Sistema de IA para Exoplanetas
+2025-10-05 10:29:15,091 - INFO - ==================================================
+2025-10-05 10:29:15,091 - INFO - 📁 Archivos de datos: 8
+2025-10-05 10:29:15,091 - INFO -    - custom_exoplanet_candidates_dataset.csv
+2025-10-05 10:29:15,092 - INFO -    - kepler_candidates_filtered.csv
+2025-10-05 10:29:15,092 - INFO -    - kepler_koi_data.csv
+2025-10-05 10:29:15,092 - INFO -    - kepler_stellar_data.csv
+2025-10-05 10:29:15,092 - INFO -    - planetary_systems_data.csv
+2025-10-05 10:29:15,092 - INFO -    - processed_kepler_candidates_filtered.csv
+2025-10-05 10:29:15,092 - INFO -    - processed_kepler_koi_data.csv
+2025-10-05 10:29:15,092 - INFO -    - tess_toi_data.csv
+2025-10-05 10:29:15,093 - INFO - 🤖 Modelos PyTorch entrenados: 0
+2025-10-05 10:29:18,735 - INFO - 🟢 Conexión API NASA: OK
+2025-10-05 10:29:18,735 - INFO - ==================================================
+2025-10-05 10:31:20,387 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 10:31:20,387 - INFO - Iniciando entrenamiento de modelos (PyTorch)...
+2025-10-05 10:31:20,387 - INFO - Entrenando modelos con processed_kepler_candidates_filtered.csv...
+2025-10-05 10:31:20,390 - INFO - 🚀 Iniciando entrenamiento con PyTorch...
+2025-10-05 10:31:20,391 - ERROR - Error al entrenar con processed_kepler_candidates_filtered.csv: could not convert string to float: 'CANDIDATE'
+2025-10-05 10:31:20,391 - INFO - Entrenando modelos con processed_kepler_koi_data.csv...
+2025-10-05 10:31:20,421 - INFO - 🚀 Iniciando entrenamiento con PyTorch...
+2025-10-05 10:31:55,391 - INFO - ✅ Modelo PyTorch entrenado - Accuracy: 0.7204
+2025-10-05 10:31:55,391 - INFO - Entrenamiento completado para 1 datasets
+2025-10-05 14:40:20,342 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 14:40:20,344 - INFO - 🌐 Lanzando interfaz web...
+2025-10-05 14:40:20,344 - INFO - Ejecutando: C:\Users\nicol\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe -m streamlit run C:\Users\nicol\OneDrive\Documentos\Nasa_IA\Nasa_IA\src\ui_app.py
+2025-10-05 14:49:25,105 - INFO - Sistema de IA para Exoplanetas inicializado
+2025-10-05 14:49:25,106 - INFO - 🌐 Lanzando interfaz web...
+2025-10-05 14:49:25,106 - INFO - Ejecutando: C:\Users\nicol\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe -m streamlit run C:\Users\nicol\OneDrive\Documentos\Nasa_IA\Nasa_IA\src\ui_app.py
